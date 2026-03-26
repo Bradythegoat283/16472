@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f1117;
+  color: white;
+}
+
+.topbar {
+  text-align: center;
+  padding: 30px;
+  background: #151924;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.card {
+  background: #1a2030;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+}
+
+.btn {
+  background: #4f8cff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.btn.secondary {
+  background: #2b3245;
+}
+
+.game-frame {
+  width: 100%;
+  height: 80vh;
+  border: none;
+}
